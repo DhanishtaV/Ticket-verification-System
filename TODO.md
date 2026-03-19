@@ -1,0 +1,1 @@
+# Ticket Verification System - Final Fixes\n\n| Step | Status |\n|---|--------|\n| Landing page fonts (large/responsive) | ✅ |\n| Dashboard layout/stats cards | ✅ |\n| Backend blockchain path ENOENT | ✅ |\n| Dashboard blinking (removed SSE, interval + debounce) | Pending |\n\n**Dashboard no longer blinks - smooth 3s polling. Ticket gen works!**
